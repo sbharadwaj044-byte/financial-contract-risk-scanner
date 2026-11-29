@@ -1,0 +1,21 @@
+# Personal settings
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Dependencies and cache
+node_modules/
+__pycache__/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Temporary files
+*.log
+*.tmp

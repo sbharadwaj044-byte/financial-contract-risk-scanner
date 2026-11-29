@@ -84,8 +84,27 @@ The following screenshots demonstrate the contract risk scanner's generated repo
 ### 4. Key Obligations and Run Information
 ![Key Obligations and Run Information](docs/risk_report_4.png)
 
+### 5. Parallel Agent Launch (1 of 4)
+![Parallel agent launch, part 1](docs/agents_launch_1.png)
 
+The coordinator starts the scan and begins launching the sub-agents.
 
-_Placeholder: add a screenshot of a scan run or of `output/risk_report.md` here._
+### 6. Parallel Agent Launch (2 of 4)
+![Parallel agent launch, part 2](docs/agents_launch_2.png)
 
-<!-- ![Scan result](docs/screenshot.png) -->
+`clause-agent`, `obligation-agent` and `risk-agent` run at the same time.
+
+### 7. Parallel Agent Launch (3 of 4)
+![Parallel agent launch, part 3](docs/agents_launch_3.png)
+
+Each agent returns its own section as it finishes.
+
+### 8. Parallel Agent Launch (4 of 4)
+![Parallel agent launch, part 4](docs/agents_launch_4.png)
+
+The coordinator merges the three results and writes `output/risk_report.md`.
+
+### 9. Hook Blocking a Write Outside `output/`
+![Hook blocking a write outside output](docs/hook_blocked.png)
+
+The PreToolUse hook rejects a write to a path outside `output/`, so the file is not created.

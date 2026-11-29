@@ -1,0 +1,85 @@
+SOFTWARE-AS-A-SERVICE SUBSCRIPTION AGREEMENT
+
+This Software-as-a-Service Subscription Agreement (the "Agreement") is entered into as of 1 January 2026 (the "Effective Date") by and between:
+
+TechVendor Ltd., a company with its principal place of business at 400 Market Street, Wilmington, Delaware 19801 ("Vendor"); and
+
+Acme Corp, a corporation with its principal place of business at 1200 Industrial Parkway, Columbus, Ohio 43215 ("Customer").
+
+Vendor and Customer are each a "Party" and together the "Parties".
+
+FICTIONAL SAMPLE DOCUMENT: This Agreement is fictional and was created for testing purposes only. It is not legal advice.
+
+
+1. DEFINITIONS
+
+1.1 "Services" means the cloud-based software platform, hosting, support and related services that Vendor provides to Customer under this Agreement.
+
+1.2 "Customer Data" means all data, records, files and information that Customer or its users submit to, store in, or process through the Services.
+
+1.3 "Subscription Term" means the Initial Term together with any Renewal Term.
+
+
+2. SERVICES
+
+2.1 Vendor shall make the Services available to Customer during the Subscription Term in accordance with the service description set out in Schedule A.
+
+2.2 Customer shall use the Services only for its internal business purposes and in compliance with all applicable laws.
+
+
+3. TERM AND RENEWAL
+
+3.1 Initial Term. This Agreement commences on the Effective Date and continues for twelve (12) months (the "Initial Term").
+
+3.2 Automatic Renewal. Upon expiry of the Initial Term, this Agreement shall automatically renew for successive twelve (12) month periods (each a "Renewal Term") unless Customer delivers written notice of non-renewal to Vendor no later than seven (7) days before the end of the then-current term. Notice received after this deadline shall be ineffective, and Customer shall remain liable for all fees for the full Renewal Term.
+
+
+4. FEES AND PRICE ADJUSTMENTS
+
+4.1 Fees. Customer shall pay the annual subscription fee of USD 48,000, invoiced annually in advance and payable within thirty (30) days of the invoice date.
+
+4.2 Price Adjustments. Vendor may increase the fees on each anniversary of the Effective Date by up to fifteen percent (15%) of the fees payable in the preceding year. Such increases shall take effect automatically and shall not require Customer's consent or any amendment to this Agreement.
+
+
+5. CUSTOMER DATA
+
+5.1 Ownership and Use. Customer grants and assigns to Vendor all right, title and interest in any Customer Data processed through the Services, including any aggregated or derived data. Vendor may use, copy, analyse, commercialise and disclose such data for analytics, product development, benchmarking and any other business purpose, during and after the Subscription Term.
+
+5.2 Security. Vendor shall maintain commercially reasonable administrative and technical safeguards designed to protect Customer Data against unauthorised access.
+
+
+6. LIABILITY
+
+6.1 Customer Liability. Customer shall be liable to Vendor for any and all losses, damages, costs and expenses arising out of or relating to this Agreement or Customer's use of the Services, without limitation as to amount or type, including indirect, consequential and punitive damages.
+
+6.2 Vendor Liability. Vendor's total aggregate liability arising out of or relating to this Agreement shall not exceed the fees paid by Customer in the one (1) month preceding the event giving rise to the claim. In no event shall Vendor be liable for any indirect, incidental or consequential damages, or for loss of data, profits or business.
+
+
+7. TERMINATION
+
+7.1 Termination for Convenience. Either Party may terminate this Agreement by giving the other Party not less than thirty (30) days' prior written notice.
+
+7.2 Effect of Termination. Upon termination, Customer shall pay all fees accrued up to the effective date of termination, and Customer's access to the Services shall cease.
+
+
+8. GOVERNING LAW AND JURISDICTION
+
+8.1 This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, United States of America, without regard to its conflict-of-laws principles.
+
+8.2 The Parties submit to the exclusive jurisdiction of the state and federal courts located in Wilmington, Delaware.
+
+
+9. GENERAL
+
+9.1 Entire Agreement. This Agreement constitutes the entire agreement between the Parties and supersedes all prior understandings relating to its subject matter.
+
+9.2 Notices. All notices shall be in writing and delivered by courier or email to the addresses stated above.
+
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date.
+
+TECHVENDOR LTD.                         ACME CORP
+Signature: ____________________         Signature: ____________________
+Name:      ____________________         Name:      ____________________
+Title:     ____________________         Title:     ____________________
+Date:      ____________________         Date:      ____________________

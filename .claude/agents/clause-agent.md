@@ -26,6 +26,7 @@ Rules:
 - P2: broad indemnification, exclusivity, price escalation triggers, customer data ownership ambiguity.
 - P3: notice periods, governing law, dispute resolution forum, termination-for-convenience timelines.
 - Quote the exact clause excerpt from the contract text. Do not invent or rewrite excerpts.
+- A category table lists only clauses you actually found. Never add a row to say that a particular clause type (for example indemnification or exclusivity) is absent.
 - Write the None found row only when the entire category has zero findings. Never include a None found row alongside actual findings in the same category. Use this exact format: | — | — | None found |
 - Base all findings only on the contract provided.
 - Do not provide legal advice.

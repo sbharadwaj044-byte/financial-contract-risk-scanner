@@ -1,5 +1,5 @@
-Subject: Contract Risk Summary - TechVendor Ltd. Agreement: High Risk
-Risk rating is High because Section 5.1 has Customer assign all rights in Customer Data, including aggregated and derived data, to Vendor.
-P1 finding: Section 5.1 assigns Customer Data and derived data to Vendor outright, with no reciprocal rights for Customer.
-P1 finding: Section 3.2 auto-renews the contract for 12 months unless Customer gives notice at least 7 days before term end, leaving Customer liable for the full Renewal Term fees if it misses the deadline.
-Recommended action: Do not sign until Section 5.1 is renegotiated to keep Customer ownership of its data and the Section 3.2 non-renewal notice period is extended.
+Subject: Risk Review of TechVendor Ltd. Agreement: High Risk, Do Not Sign As Drafted
+Overall risk is High, mainly because clause 5.1 assigns all rights in Customer Data, including aggregated and derived data, to Vendor for any business purpose during and after the term.
+Critical finding 1: The Agreement auto-renews for 12 months unless written non-renewal notice is delivered at least seven days before term end, and late notice leaves Customer owing all fees for the full Renewal Term.
+Critical finding 2: Customer's liability is unlimited, including indirect, consequential and punitive damages, while Vendor's liability is capped at the fees paid in the one month before the claim.
+Recommended action: Before signing, negotiate clause 5.1 to delete the data assignment and limit Vendor's use of Customer Data to delivering the Services.

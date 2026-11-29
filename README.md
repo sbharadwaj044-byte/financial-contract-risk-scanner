@@ -1,25 +1,75 @@
 # Financial Contract Risk Scanner
 
-An individual capstone project that reviews financial contracts and points out clauses that may be risky.
+An individual capstone project that reviews a financial contract, flags risky clauses by severity, lists each party's obligations, and ends with a pass/fail gate. It is built entirely from Claude Code files (agents, slash commands and a hook), with no separate application code. It is a learning project and not legal advice.
 
-## Status
+## Features
 
-Early setup. The folder structure is in place, and no application code has been written yet.
+- Severity-rated clause findings: P1 critical, P2 major, P3 minor
+- Overall risk rating (High / Medium / Low) with a short critical summary
+- Key obligations for each named party
+- A final `GATE: FAIL` (at least one P1 finding) or `GATE: PASS` line
+- A 5-line executive summary email drafted from the report (Phase 3 feature)
+
+## How the Three Agents Work in Parallel
+
+`coordinator.md` reads the contract once, then launches three sub-agents in a single step. Each receives the full contract text and returns one part of the report:
+
+| Agent | Returns |
+|---|---|
+| `clause-agent` | P1, P2 and P3 clause tables |
+| `obligation-agent` | Key Obligations for each party |
+| `risk-agent` | Risk Rating and Critical Summary |
+
+The coordinator waits for all three, merges their sections in a fixed order without rewriting them, adds Run Info, sets the gate line and writes `output/risk_report.md`.
+
+## Models
+
+- Coordinator: the session model, set to `sonnet` in `.claude/settings.json`
+- Sub-agents: `haiku` (set in each agent file)
+
+## How to Run
+
+Start Claude Code in the project folder, then use the slash commands:
+
+| Command | What it does | Output |
+|---|---|---|
+| `/scan-contract input/sample_contract.txt` | Full scan with all three agents | `output/risk_report.md` |
+| `/extract-obligations input/sample_contract.txt` | Obligations only | `output/obligations.md` |
+| `/draft-email output/risk_report.md` | 5-line executive summary email | `output/summary_email.md` |
+
+Headless alternative: `claude -p "Follow coordinator.md for input/sample_contract.txt" --permission-mode acceptEdits`
+
+## Output Files
+
+- `output/risk_report.md`: the full report, ending with the gate line
+- `output/obligations.md`: obligations for each party
+- `output/summary_email.md`: the Phase 3 email (subject, risk rating, two critical findings, recommended action)
+- `output/validation_report.md`: validation tests, fixes and known limitations
+
+## Safety Hook
+
+`.claude/hooks/pre_tool_use.js` runs before Write and Edit calls. It blocks writes outside `output/` and the project's own files (`.claude/`, `CLAUDE.md`, `coordinator.md`, `README.md`, `.gitignore`), so contracts in `input/` cannot be changed by those tools.
+
+**Limitation:** the hook lets every Bash command through, so shell commands can still write anywhere.
 
 ## Folder Structure
 
 ```
 contract-risk-scanner/
 ├── .claude/
-│   ├── agents/     # Custom Claude Code subagents (specialized helpers)
-│   ├── commands/   # Custom slash commands (reusable prompts)
-│   └── hooks/      # Scripts that run automatically at certain moments
-├── input/          # Contracts to be scanned go here
-├── output/         # Risk reports produced by the scanner go here
-├── CLAUDE.md       # Instructions and context for Claude Code
-└── README.md       # This file: project overview for people
+│   ├── agents/       # clause-agent, obligation-agent, risk-agent
+│   ├── commands/     # scan-contract, extract-obligations, draft-email
+│   ├── hooks/        # pre_tool_use.js
+│   └── settings.json # model and hook configuration
+├── input/            # contracts to scan (read-only)
+├── output/           # generated reports and email
+├── coordinator.md    # merge and gate instructions
+├── CLAUDE.md         # project context for Claude Code
+└── README.md
 ```
 
-## How to Use
+## Screenshot
 
-To be added once the scanner is built.
+_Placeholder: add a screenshot of a scan run or of `output/risk_report.md` here._
+
+<!-- ![Scan result](docs/screenshot.png) -->

@@ -68,7 +68,23 @@ contract-risk-scanner/
 └── README.md
 ```
 
-## Screenshot
+## Screenshots
+
+The following screenshots demonstrate the contract risk scanner's generated report and its key findings.
+
+### 1. Report Overview
+![Report Overview](docs/risk_report_1.png)
+
+### 2. Critical Summary and High-Priority Risks
+![Critical Summary and P1 Risks](docs/risk_report_2.png)
+
+### 3. Medium and Low-Priority Risks
+![P2 and P3 Risks](docs/risk_report_3.png)
+
+### 4. Key Obligations and Run Information
+![Key Obligations and Run Information](docs/risk_report_4.png)
+
+
 
 _Placeholder: add a screenshot of a scan run or of `output/risk_report.md` here._
 
